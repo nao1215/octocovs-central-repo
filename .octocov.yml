@@ -28,6 +28,7 @@ central:
       - artifact://nao1215/truss
       - artifact://nao1215/metamon
       - artifact://nao1215/qrkit
+      - artifact://nao1215/gomagi
       - artifact://nao1215/dataprep
       - artifact://nao1215/datastream
       - artifact://nao1215/yabase
